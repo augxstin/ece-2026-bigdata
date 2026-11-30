@@ -77,13 +77,13 @@ spec:
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: hop-web-${KUBERNETES_NAMESPACE}
+  name: hop-web-user-a-polette-ece
   annotations:
     nginx.ingress.kubernetes.io/ssl-redirect: "false"
 spec:
   ingressClassName: nginx
   rules:
-    - host: hop-web-${KUBERNETES_NAMESPACE}.lab.adm.adaltas.cloud
+    - host: hop-web-user-a-polette-ece.lab.adm.adaltas.cloud
       http:
         paths:
           - path: /
@@ -95,4 +95,4 @@ spec:
                   number: 8080
   tls:
     - hosts:
-        - hop-web-${KUBERNETES_NAMESPACE}.lab.adm.adaltas.cloud
+        - hop-web-user-a-polette-ece.lab.adm.adaltas.cloud
