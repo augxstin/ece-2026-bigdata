@@ -96,7 +96,7 @@ sql("""
     GROUP BY product
 """)
 
-snapshots = sql("SELECT snapshot_id, committed_at, operation FROM lakehouse.gold.\"top_products\" ORDER BY committed_at")
+snapshots = sql("SELECT snapshot_id, committed_at, operation FROM lakehouse.gold.\"top_products$snapshots\" ORDER BY committed_at")
 print(snapshots)
 
 print("\n[OK] Validation du Lab 2 Trino terminée avec succès.")
