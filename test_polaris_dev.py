@@ -1,4 +1,4 @@
-﻿import os
+import os
 from pyspark.sql import SparkSession
 
 BUCKET = os.environ.get("KUBERNETES_NAMESPACE", "default")

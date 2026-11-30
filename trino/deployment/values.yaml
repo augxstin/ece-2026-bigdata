@@ -1,4 +1,4 @@
-﻿trino:
+trino:
   image:
     tag: "480"
   server:

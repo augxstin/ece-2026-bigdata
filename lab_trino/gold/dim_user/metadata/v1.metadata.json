@@ -1,4 +1,4 @@
-﻿{
+{
   "format-version" : 2,
   "table-uuid" : "f9e8d7c6-b5a4-3210-9876-54321fedcba0",
   "location" : "s3a://warehouse/gold/dim_user",
